@@ -1,8 +1,9 @@
 name: 史诗（Epic）
 description: 一组需要跨多次迭代完成的关联工作
-title: "[史诗] "
+title: "[Epic] "
+labels: ["epic"]
 projects: ["biorchestra/1"]
-type: Epic
+type: Task
 body:
   - type: textarea
     id: goal

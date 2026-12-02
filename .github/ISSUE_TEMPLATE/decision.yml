@@ -3,7 +3,7 @@ description: 需要拍板的取舍，结论通常落成 ADR
 title: "[决策] "
 labels: ["needs-decision"]
 projects: ["biorchestra/1"]
-type: Decision
+type: Task
 body:
   - type: textarea
     id: question
