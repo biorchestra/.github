@@ -1,4 +1,4 @@
-name: 任务
+name: 任务（Task）
 description: 登记一项目标明确、可以独立验收的工作
 title: "[任务] "
 projects: ["biorchestra/1"]

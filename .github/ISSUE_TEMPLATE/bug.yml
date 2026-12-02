@@ -1,4 +1,4 @@
-name: 缺陷
+name: 缺陷（Bug）
 description: 报告可复现的行为错误或与设计不一致的视觉问题
 title: "[缺陷] "
 projects: ["biorchestra/1"]
