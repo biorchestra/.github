@@ -44,10 +44,16 @@
 
 ## Issue Type 与标签的分工
 
-- 类型用 Issue Type：`Epic`、`Feature`、`Bug`、`Task`、`Decision`。一个 issue 只有一个类型。
+- 可用的 Issue Type 只有 `Task`、`Bug`、`Feature`，一个 issue 只有一个类型。
+- Epic 用组合约定表达：标题前缀 `[Epic]` + 标签 `epic`，子任务用 sub-issues 挂接。
+- 决策用组合约定表达：标题前缀 `[决策]` + 标签 `needs-decision`，结论落到 ADR 或
+  issue 结论里。
+- 若日后获得 Issue Type 管理权限，可增设 `Epic` 与 `Decision` 类型，届时再把对应表单的
+  `type` 切换过去。
 - 标签表达状态或属性，不表达类型：
   - `blocked`：被外部条件阻塞，正文写明阻塞项。
   - `needs-decision`：等用户或架构拍板。
+  - `epic`：Epic 工作项的标识，与标题前缀 `[Epic]` 同时使用。
   - `license-gate`：受许可审计红线约束，合并前必须确认许可条件。
   - `tech-debt`：不改变行为的结构性债务。
   - `security`：安全相关，优先级至少 P1。
@@ -55,6 +61,7 @@
 
 ## Epic 与 sub-issues
 
+- Epic 通过 `[Epic]` 标题前缀与 `epic` 标签识别，Issue Type 仍为 `Task`。
 - Epic 统一放在 `biorchestra/platform`，作为跨仓工作的挂载点。
 - 子 issue 可以位于任意仓库，通过 sub-issues 挂到 Epic 下；不在 Epic 正文维护勾选清单，
   避免正文与真实状态不一致。
