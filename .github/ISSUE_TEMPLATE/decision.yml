@@ -1,0 +1,51 @@
+name: 决策
+description: 需要拍板的取舍，结论通常落成 ADR
+title: "[决策] "
+labels: ["needs-decision"]
+projects: ["biorchestra/1"]
+type: Decision
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 要决策的问题
+      description: 用一句话写清需要拍板什么，以及为什么现在必须决定。
+      placeholder: 是否……
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: 选项
+      description: 每个选项单独一段，写清做法、收益、代价；至少两个选项。
+      placeholder: |
+        选项 A：做法……；收益……；代价……
+
+        选项 B：做法……；收益……；代价……
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: 推荐与原因
+      description: 给出推荐选项，并说明依据。
+      placeholder: 推荐选项 X，因为……
+    validations:
+      required: true
+  - type: textarea
+    id: consequences
+    attributes:
+      label: 不决策的后果
+      description: 如果继续拖下去，会阻塞什么、增加什么成本。
+      placeholder: 不决策将导致……
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: 期望落地形式
+      description: 结论以什么形式固化。
+      options:
+        - ADR
+        - 仅 issue 结论
+        - 其他
+    validations:
+      required: true

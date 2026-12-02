@@ -1,0 +1,51 @@
+name: 任务
+description: 登记一项目标明确、可以独立验收的工作
+title: "[任务] "
+projects: ["biorchestra/1"]
+type: Task
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景与目标
+      description: 说明为什么要做、期望达到的结果。避免“优化”“完善”这类无法验收的表述。
+      placeholder: 现状是什么，问题在哪里，做完之后会变成什么样。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 完成标准
+      description: 写成可验证的条件，例如一条命令及其预期输出、一个页面行为、一组测试结果。
+      placeholder: |
+        - 运行 `make test` 全部通过
+        - 打开 /health 返回 200，响应体为 {"status":"ok"}
+    validations:
+      required: true
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: 范围外
+      description: 明确这次不做什么，避免范围蔓延。
+      placeholder: 本次不涉及的部分，以及后续可能单独登记的内容。
+  - type: dropdown
+    id: area
+    attributes:
+      label: 涉及区域
+      description: 选择主要受影响的部分；跨多个区域时选最主要的一个，其余在背景里说明。
+      options:
+        - server
+        - web
+        - contracts
+        - tool-runtime
+        - deploy-ci
+        - security-license
+        - docs
+    validations:
+      required: true
+  - type: input
+    id: references
+    attributes:
+      label: 关联
+      description: 填写相关的 issue、PR 或 ADR 编号，用逗号分隔。
+      placeholder: "#12, #34, ADR-0007"

@@ -1,0 +1,38 @@
+name: 史诗
+description: 一组需要跨多次迭代完成的关联工作
+title: "[史诗] "
+projects: ["biorchestra/1"]
+type: Epic
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目标
+      description: 这组工作最终要达成什么，面向谁、解决什么问题。
+      placeholder: 达成之后，用户可以……
+    validations:
+      required: true
+  - type: textarea
+    id: children
+    attributes:
+      label: 子任务清单
+      description: 用 sub-issues 把子任务挂到本 issue 下，不要在正文维护勾选清单；子任务可以位于其他仓库。
+      placeholder: |
+        - 在 side panel 的 Sub-issues 中添加子任务
+        - 每个子任务单独写背景与完成标准
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完成判据
+      description: 什么条件下可以关闭这个 Epic，写成可验证的条件。
+      placeholder: 所有子任务完成，且……
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: 风险与依赖
+      description: 外部依赖、前置条件、可能拖慢进度的事项。
+      placeholder: 依赖……；风险……

@@ -1,0 +1,57 @@
+name: 缺陷
+description: 报告可复现的行为错误或与设计不一致的视觉问题
+title: "[缺陷] "
+projects: ["biorchestra/1"]
+type: Bug
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 现象
+      description: 实际发生了什么，影响范围有多大。
+      placeholder: 哪个功能、哪个页面、哪条链路出了问题，表现为……
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 按顺序写清每一步，尽量让别人照着就能重现。
+      placeholder: |
+        1. 打开……
+        2. 点击……
+        3. 观察到……
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 正确的结果应该是什么，依据是什么（需求、设计稿或接口约定）。
+      placeholder: 期望看到……
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 环境
+      description: 问题出现在哪个环境。
+      options:
+        - dev 集群
+        - 本地
+        - CI
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 日志片段、截图描述、请求 id 等。不要粘贴密钥、口令、访问令牌与个人数据。
+      placeholder: 相关日志、截图说明、请求 id、时间点。
+  - type: checkboxes
+    id: visual
+    attributes:
+      label: 是否视觉偏差
+      description: 不符合设计稿或与既有风格不统一，同样按缺陷处理。
+      options:
+        - label: 这是视觉偏差（布局、间距、颜色、字体或组件样式与设计不一致）
