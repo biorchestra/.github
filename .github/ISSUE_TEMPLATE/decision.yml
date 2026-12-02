@@ -1,4 +1,4 @@
-name: 决策
+name: 决策（Decision）
 description: 需要拍板的取舍，结论通常落成 ADR
 title: "[决策] "
 labels: ["needs-decision"]
